@@ -33,6 +33,9 @@ Beyond development I work on **digital marketing**: SEO, web analytics and data-
 
 ## 💼 What I build
 
+I have built more than 15 web applications; most are private products still in development, so I describe them by category:
+
+
 | Area | What it covers |
 |---|---|
 | 🏢 **Business management** | ERP modules, accounting, invoicing and billing |
